@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu | Spice Delight</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #fff7ed;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #7c2d12;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  background: #f97316;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Menu Page */
+.menu-section {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #7c2d12;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.menu-card {
+  
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.menu-card span {
+  color: #f97316;
+  font-weight: bold;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: none;
+  background: #fed7aa;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #f97316;
+  color: white;
+}
+
+/* Forms */
+.reservation-form,
+.contact-form {
+  max-width: 450px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reservation-form input,
+.contact-form input,
+.contact-form textarea,
+.reservation-form select,
+.reservation-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.success-msg {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <h2 class="logo">Spice Delight</h2>
+  <ul class="nav-links">
+    <li><a href="homepage.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="reservation.html">Reservation</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="menu-section">
+  <h1 class="section-title">Our Menu</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="veg">Veg</button>
+    <button class="filter-btn" data-filter="nonveg">Non-Veg</button>
+    <button class="filter-btn" data-filter="drinks">Drinks</button>
+  </div>
+
+  <!-- Menu Grid -->
+  <div class="menu-grid">
+
+    <div class="menu-card" data-category="veg">
+      <img src="pizza.jpg" alt="Pizza">
+      <h3>Margherita Pizza</h3>
+      <p>Classic cheese & tomato pizza</p>
+
+      <span>₹299</span>
+    </div>
+
+    <div class="menu-card" data-category="veg">
+      <img src="white-sauce-pasta.jpg" alt="Pasta">
+      <h3>White Sauce Pasta</h3>
+      <p>Creamy Italian pasta</p>
+      <span>₹249</span>
+    </div>
+
+    <div class="menu-card" data-category="nonveg">
+      <img src="grille.jpg" alt="Chicken">
+      <h3>Grilled Chicken</h3>
+      <p>Spicy grilled chicken with herbs</p>
+      <span>₹349</span>
+    </div>
+
+    <div class="menu-card" data-category="nonveg">
+      <img src="fried fish.jpg" alt="Fish">
+      <h3>Fried Fish</h3>
+      <p>Crispy fried fish with tartar sauce</p>
+      <span>₹329</span>
+    </div>
+
+    <div class="menu-card" data-category="drinks">
+      <img src="coca cola.jpg" alt="Coke">
+      <h3>Coca Cola</h3>
+      <p>Chilled soft drink</p>                  
+      <span>₹99</span>
+    </div>
+
+    <div class="menu-card" data-category="drinks">                       
+      <img src="mix fruit.jpg" alt="Mocktail">
+      <h3>Fruit Mocktail</h3>
+      <p>Fresh fruit mixed mocktail</p>
+      <span>₹149</span>
+    </div>
+     
+  </div>
+</section>
+
+<script src="menu.js"></script>
+</body>
+</html>                     <!--HELLO SANIKA!-->

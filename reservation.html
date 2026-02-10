@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservation | Spice Delight</title>
+  <style>
+    .reservation-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.reservation-form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.success-msg {
+  margin-top: 20px;
+  color: green;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <h2 class="logo">Spice Delight</h2>
+  <ul class="nav-links">
+    <li><a href="homepage.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="reservation.html">Reservation</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="reservation-section">
+  <h1 class="section-title">Book a Table</h1>
+
+  <form id="reservationForm" class="reservation-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="date" id="date" required>
+    <input type="time" id="time" required>
+    <select id="guests" required>
+      <option value="">Number of Guests</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4+</option>
+    </select>
+    <textarea id="message" placeholder="Special Requests"></textarea>
+
+    <button type="submit" class="btn">Reserve Now</button>
+  </form>
+
+  <p id="successMsg" class="success-msg"></p>
+</section>
+
+<script src="script.js"></script>
